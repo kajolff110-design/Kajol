@@ -1,7 +1,7 @@
 // =======================================================
-// WEBSITE NAME (NICKNAME)
+// WEBSITE NAME (KAJOL TOP UP)
 // =======================================================
-var website_name = "YASIN";
+var website_name = "KAJOL TOP UP";
 
 // =======================================================
 // TELEGRAM CHANNEL LINK
